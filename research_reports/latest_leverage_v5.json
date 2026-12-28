@@ -12,9 +12,9 @@
     "TQQQ",
     "SOXL"
   ],
-  "common_sessions": 2757,
+  "common_sessions": 2761,
   "start_requested": "2016-01-01",
-  "end_requested": "2026-12-20",
+  "end_requested": "2026-12-27",
   "assumptions": {
     "signals": "QQQ close drawdown vs running all-time high, applied next session",
     "trading": "Close-to-close return approximation, no live orders",
@@ -30,16 +30,16 @@
   "v5_strategies": {
     "fast": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 5.497297509087831,
-      "cagr": 0.18629885443242844,
-      "mdd": -0.32329654722066226,
-      "sharpe": 0.879110162793151,
-      "turnover": 62.97254826290585,
+      "end": "2026-12-24",
+      "total_return": 5.422037363136143,
+      "cagr": 0.1847365500141036,
+      "mdd": -0.32329654721987566,
+      "sharpe": 0.8733361904385235,
+      "turnover": 62.97254826289738,
       "rebalances": 182,
-      "transaction_cost_krw": 4778471.640464189,
-      "ending_krw": 64972975.090878315,
-      "average_invested_fraction": 0.8548120152730319,
+      "transaction_cost_krw": 4778471.640441454,
+      "ending_krw": 64220373.631361425,
+      "average_invested_fraction": 0.8547292140660424,
       "parameters": {
         "variant": "fast",
         "fee_bps": 30.0,
@@ -51,35 +51,35 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.06726688601996078,
-          "mdd_within_window": -0.31511233085936663
+          "return": -0.06726688601731767,
+          "mdd_within_window": -0.31511233086076074
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.31359610701059304,
-          "mdd_within_window": -0.32160938536130024
+          "return": -0.3135961070100194,
+          "mdd_within_window": -0.3216093853605394
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 1.9809627596849655,
-          "mdd_within_window": -0.2299596971635982
+          "return": 1.9809627596802253,
+          "mdd_within_window": -0.22995969716353337
         }
       }
     },
     "confirmed": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 5.792970984685603,
-      "cagr": 0.19112809159845567,
-      "mdd": -0.3151123308593671,
-      "sharpe": 0.9107192534480159,
-      "turnover": 46.20637944846488,
-      "rebalances": 122,
-      "transaction_cost_krw": 3670157.437212396,
-      "ending_krw": 67929709.84685603,
-      "average_invested_fraction": 0.8423908444236757,
+      "end": "2026-12-24",
+      "total_return": 5.749590695565859,
+      "cagr": 0.19012098097205432,
+      "mdd": -0.3151123308607606,
+      "sharpe": 0.907161441387468,
+      "turnover": 47.109290307935844,
+      "rebalances": 125,
+      "transaction_cost_krw": 3852667.5986514986,
+      "ending_krw": 67495906.95565858,
+      "average_invested_fraction": 0.8421143085990073,
       "parameters": {
         "variant": "confirmed",
         "fee_bps": 30.0,
@@ -91,35 +91,35 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.10412423040370722,
-          "mdd_within_window": -0.3151123308593671
+          "return": -0.10412423040148666,
+          "mdd_within_window": -0.3151123308607606
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.2518385585749,
-          "mdd_within_window": -0.27278018247021396
+          "return": -0.2518385585748921,
+          "mdd_within_window": -0.27278018246996727
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 1.8597956332593455,
-          "mdd_within_window": -0.229959697163599
+          "return": 1.8597956332555015,
+          "mdd_within_window": -0.22995969716353326
         }
       }
     },
     "volatility": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 5.739650348018184,
-      "cagr": 0.1902715083537838,
-      "mdd": -0.28929766353821973,
-      "sharpe": 0.919683607274673,
-      "turnover": 42.84443495932971,
-      "rebalances": 124,
-      "transaction_cost_krw": 3496997.60609511,
-      "ending_krw": 67396503.48018184,
-      "average_invested_fraction": 0.8402385772470207,
+      "end": "2026-12-24",
+      "total_return": 5.696610567455186,
+      "cagr": 0.1892664030628488,
+      "mdd": -0.2892976635391865,
+      "sharpe": 0.9160590643170448,
+      "turnover": 43.7473458188038,
+      "rebalances": 127,
+      "transaction_cost_krw": 3678075.1752302595,
+      "ending_krw": 66966105.67455186,
+      "average_invested_fraction": 0.8399651606501441,
       "parameters": {
         "variant": "volatility",
         "fee_bps": 30.0,
@@ -131,20 +131,20 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.08076226838139478,
-          "mdd_within_window": -0.28929766353821973
+          "return": -0.08076226838091016,
+          "mdd_within_window": -0.2892976635391865
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.2518385585749001,
-          "mdd_within_window": -0.27278018247021363
+          "return": -0.25183855857489135,
+          "mdd_within_window": -0.2727801824699667
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 1.8092744778272913,
-          "mdd_within_window": -0.2299596971635991
+          "return": 1.8092744778238186,
+          "mdd_within_window": -0.22995969716353337
         }
       }
     }
@@ -152,16 +152,16 @@
   "v4_strategies": {
     "hybrid_recovery_cap10": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 6.316867198833923,
-      "cagr": 0.19923409237226575,
-      "mdd": -0.3151123308593672,
-      "sharpe": 0.9271676971399528,
-      "turnover": 39.1352932314639,
-      "rebalances": 99,
-      "transaction_cost_krw": 3290854.4691673983,
-      "ending_krw": 73168671.98833923,
-      "average_invested_fraction": 0.8562164850104806,
+      "end": "2026-12-24",
+      "total_return": 6.270141279454307,
+      "cagr": 0.1982079594335271,
+      "mdd": -0.31511233086076096,
+      "sharpe": 0.9236568960310362,
+      "turnover": 40.03820409093345,
+      "rebalances": 102,
+      "transaction_cost_krw": 3487440.413182688,
+      "ending_krw": 72701412.79454307,
+      "average_invested_fraction": 0.8559199120255412,
       "parameters": {
         "variant": "recovery",
         "cap3": 0.1,
@@ -173,35 +173,35 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.10412423040370777,
-          "mdd_within_window": -0.3151123308593672
+          "return": -0.10412423040148688,
+          "mdd_within_window": -0.31511233086076096
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.27026422182417076,
-          "mdd_within_window": -0.2955203135109191
+          "return": -0.2702642218244531,
+          "mdd_within_window": -0.29552031351075914
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 2.019645873704355,
-          "mdd_within_window": -0.2299596971635982
+          "return": 2.0196458737002807,
+          "mdd_within_window": -0.2299596971635336
         }
       }
     },
     "hybrid_strict_cap10": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 6.106922961341169,
-      "cagr": 0.19605111255085772,
-      "mdd": -0.3151123308593671,
-      "sharpe": 0.9271194132495983,
-      "turnover": 36.15304507484128,
+      "end": "2026-12-24",
+      "total_return": 6.051810382419361,
+      "cagr": 0.19488231108655163,
+      "mdd": -0.31511233086076085,
+      "sharpe": 0.9230336282877148,
+      "turnover": 36.15304507483112,
       "rebalances": 84,
-      "transaction_cost_krw": 2986095.6671228306,
-      "ending_krw": 71069229.6134117,
-      "average_invested_fraction": 0.8401196841943015,
+      "transaction_cost_krw": 2986095.6671045627,
+      "ending_krw": 70518103.82419361,
+      "average_invested_fraction": 0.8396307102339314,
       "parameters": {
         "variant": "strict",
         "cap3": 0.1,
@@ -213,35 +213,35 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.10412423040370822,
-          "mdd_within_window": -0.3151123308593671
+          "return": -0.10412423040148677,
+          "mdd_within_window": -0.31511233086076085
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.22087708252083393,
-          "mdd_within_window": -0.2532387770050508
+          "return": -0.2208770825209906,
+          "mdd_within_window": -0.2532387770049246
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 1.8681024786019798,
-          "mdd_within_window": -0.22995969716359876
+          "return": 1.868102478597971,
+          "mdd_within_window": -0.22995969716353337
         }
       }
     },
     "hybrid_balanced_cap10": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 6.037263726861779,
-      "cagr": 0.19497610777636099,
-      "mdd": -0.31511233085936685,
-      "sharpe": 0.9215323380953617,
-      "turnover": 38.536370588961,
+      "end": "2026-12-24",
+      "total_return": 5.982691339537024,
+      "cagr": 0.19380996422036523,
+      "mdd": -0.3151123308607606,
+      "sharpe": 0.9174597024930113,
+      "turnover": 38.53637058895146,
       "rebalances": 96,
-      "transaction_cost_krw": 3125799.174205577,
-      "ending_krw": 70372637.2686178,
-      "average_invested_fraction": 0.8426028949676415,
+      "transaction_cost_krw": 3125799.1741871787,
+      "ending_krw": 69826913.39537024,
+      "average_invested_fraction": 0.8421103221510814,
       "parameters": {
         "variant": "balanced",
         "cap3": 0.1,
@@ -253,35 +253,35 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.10412423040370755,
-          "mdd_within_window": -0.31511233085936685
+          "return": -0.10412423040148655,
+          "mdd_within_window": -0.3151123308607606
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.23398857228403913,
-          "mdd_within_window": -0.267061263802022
+          "return": -0.2339885722842272,
+          "mdd_within_window": -0.2670612638019352
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 1.8916951243823572,
-          "mdd_within_window": -0.2299596971635991
+          "return": 1.891695124378498,
+          "mdd_within_window": -0.22995969716353304
         }
       }
     },
     "hybrid_recovery_no3x": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 6.322735656609758,
-      "cagr": 0.1993218664429912,
-      "mdd": -0.3151123308593672,
-      "sharpe": 0.9325836751707803,
-      "turnover": 38.11633487070451,
-      "rebalances": 99,
-      "transaction_cost_krw": 3211343.467357459,
-      "ending_krw": 73227356.56609759,
-      "average_invested_fraction": 0.8541374318586535,
+      "end": "2026-12-24",
+      "total_return": 6.275972260930777,
+      "cagr": 0.19829552707627984,
+      "mdd": -0.31511233086076096,
+      "sharpe": 0.929044727100214,
+      "turnover": 39.01924573017316,
+      "rebalances": 102,
+      "transaction_cost_krw": 3408087.0821734085,
+      "ending_krw": 72759722.60930777,
+      "average_invested_fraction": 0.8538438719942247,
       "parameters": {
         "variant": "recovery",
         "cap3": 0.0,
@@ -293,20 +293,20 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.10412423040370777,
-          "mdd_within_window": -0.3151123308593672
+          "return": -0.10412423040148688,
+          "mdd_within_window": -0.31511233086076096
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.27026422182417076,
-          "mdd_within_window": -0.2955203135109191
+          "return": -0.2702642218244531,
+          "mdd_within_window": -0.29552031351075914
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 2.022067766001461,
-          "mdd_within_window": -0.2299596971635991
+          "return": 2.022067765996213,
+          "mdd_within_window": -0.22995969716353326
         }
       }
     }
@@ -314,15 +314,15 @@
   "v3_strategies": {
     "trend_daily_weekly_cap10": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 6.083089189870842,
-      "cagr": 0.19568438357073847,
-      "mdd": -0.3151123308593671,
-      "sharpe": 0.9277211442896781,
-      "turnover": 35.65202452621708,
+      "end": "2026-12-24",
+      "total_return": 6.0281614364547815,
+      "cagr": 0.19451648899214358,
+      "mdd": -0.31511233086076085,
+      "sharpe": 0.9236245040393998,
+      "turnover": 35.65202452620945,
       "rebalances": 84,
-      "transaction_cost_krw": 2939782.5618954245,
-      "ending_krw": 70830891.89870842,
+      "transaction_cost_krw": 2939782.5618783818,
+      "ending_krw": 70281614.36454782,
       "parameters": {
         "cap_3x": 0.1,
         "cap_2x": 0.2,
@@ -333,34 +333,34 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.10412423040370822,
-          "mdd_within_window": -0.3151123308593671
+          "return": -0.10412423040148677,
+          "mdd_within_window": -0.31511233086076085
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.22087708252083393,
-          "mdd_within_window": -0.2532387770050508
+          "return": -0.2208770825209906,
+          "mdd_within_window": -0.2532387770049246
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 1.8584840122980224,
-          "mdd_within_window": -0.22995969716359932
+          "return": 1.8584840122951416,
+          "mdd_within_window": -0.22995969716353326
         }
       }
     },
     "trend_daily_only_cap10": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 5.4614683604518826,
-      "cagr": 0.1857001532457534,
-      "mdd": -0.3151123308593673,
-      "sharpe": 0.8812856616107058,
-      "turnover": 45.651799668165246,
+      "end": "2026-12-24",
+      "total_return": 5.412262235518971,
+      "cagr": 0.1845720587414339,
+      "mdd": -0.31511233086076074,
+      "sharpe": 0.877338880328813,
+      "turnover": 45.6517996681586,
       "rebalances": 104,
-      "transaction_cost_krw": 3616007.2567788186,
-      "ending_krw": 64614683.60451882,
+      "transaction_cost_krw": 3616007.256764809,
+      "ending_krw": 64122622.3551897,
       "parameters": {
         "cap_3x": 0.1,
         "cap_2x": 0.2,
@@ -371,34 +371,34 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.07335697577890576,
-          "mdd_within_window": -0.3151123308593673
+          "return": -0.07335697577627653,
+          "mdd_within_window": -0.31511233086076074
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.2719153179340875,
-          "mdd_within_window": -0.30335051487460074
+          "return": -0.2719153179342485,
+          "mdd_within_window": -0.30335051487450004
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 1.8915793828037804,
-          "mdd_within_window": -0.23088396812772816
+          "return": 1.8915793828035334,
+          "mdd_within_window": -0.2308839681276782
         }
       }
     },
     "trend_daily_weekly_cap0": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 6.087830445064644,
-      "cagr": 0.19575742626822668,
-      "mdd": -0.3151123308593671,
-      "sharpe": 0.9328882296271247,
-      "turnover": 34.63910008522967,
+      "end": "2026-12-24",
+      "total_return": 6.032865924284987,
+      "cagr": 0.19458935107538644,
+      "mdd": -0.31511233086076085,
+      "sharpe": 0.9287614292853631,
+      "turnover": 34.639100085221536,
       "rebalances": 84,
-      "transaction_cost_krw": 2859520.3231877135,
-      "ending_krw": 70878304.45064645,
+      "transaction_cost_krw": 2859520.32317045,
+      "ending_krw": 70328659.24284987,
       "parameters": {
         "cap_3x": 0.0,
         "cap_2x": 0.2,
@@ -409,20 +409,20 @@
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": -0.10412423040370822,
-          "mdd_within_window": -0.3151123308593671
+          "return": -0.10412423040148677,
+          "mdd_within_window": -0.31511233086076085
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.22087708252083393,
-          "mdd_within_window": -0.2532387770050508
+          "return": -0.2208770825209906,
+          "mdd_within_window": -0.2532387770049246
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 1.86039741502477,
-          "mdd_within_window": -0.229959697163599
+          "return": 1.8603974150207714,
+          "mdd_within_window": -0.2299596971635336
         }
       }
     }
@@ -430,133 +430,133 @@
   "v2_strategies": {
     "original_daily": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 11.613877460427856,
-      "cagr": 0.260364361626511,
-      "mdd": -0.48176279827458857,
-      "sharpe": 0.8945373549260679,
-      "turnover": 70.28471089307024,
-      "rebalances": 2756,
-      "transaction_cost_krw": 9197854.579369148,
-      "ending_krw": 126138774.60427856,
+      "end": "2026-12-24",
+      "total_return": 11.42545917800974,
+      "cagr": 0.2582004700040379,
+      "mdd": -0.4817627982768349,
+      "sharpe": 0.8891159854317237,
+      "turnover": 70.32903613131565,
+      "rebalances": 2760,
+      "transaction_cost_krw": 9214301.412528954,
+      "ending_krw": 124254591.7800974,
       "rebalance_policy": "daily",
       "regimes": {
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": 0.07365930181720381,
-          "mdd_within_window": -0.3446571300943918
+          "return": 0.07365930180505931,
+          "mdd_within_window": -0.3446571300970358
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.38083273119258154,
-          "mdd_within_window": -0.4805168597148135
+          "return": -0.38083273119636696,
+          "mdd_within_window": -0.48051685971709
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 3.313898273497003,
-          "mdd_within_window": -0.2896422981108685
+          "return": 3.3138982734982507,
+          "mdd_within_window": -0.289642298110974
         }
       }
     },
     "managed_daily": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 10.412060559674567,
-      "cagr": 0.24889643187648747,
-      "mdd": -0.45660277129294624,
-      "sharpe": 0.8824789664958914,
-      "turnover": 65.40369255950009,
-      "rebalances": 2756,
-      "transaction_cost_krw": 8188999.108555053,
-      "ending_krw": 114120605.59674567,
+      "end": "2026-12-24",
+      "total_return": 10.24159427314842,
+      "cagr": 0.24676929354117072,
+      "mdd": -0.45660277129457993,
+      "sharpe": 0.8769123701168038,
+      "turnover": 65.44801779773007,
+      "rebalances": 2760,
+      "transaction_cost_krw": 8203878.930931842,
+      "ending_krw": 112415942.7314842,
       "rebalance_policy": "daily",
       "regimes": {
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": 0.07365930181720381,
-          "mdd_within_window": -0.3446571300943918
+          "return": 0.07365930180505931,
+          "mdd_within_window": -0.3446571300970358
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.41293998416977196,
-          "mdd_within_window": -0.4552963433517122
+          "return": -0.41293998417203437,
+          "mdd_within_window": -0.45529634335337565
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 3.093622492242905,
-          "mdd_within_window": -0.2896422981108687
+          "return": 3.093622492240046,
+          "mdd_within_window": -0.28964229811097353
         }
       }
     },
     "original_threshold": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 12.272540113101277,
-      "cagr": 0.2662344144410078,
-      "mdd": -0.4724183857153935,
-      "sharpe": 0.9057241727271098,
-      "turnover": 55.57856561244904,
+      "end": "2026-12-24",
+      "total_return": 12.079492655189318,
+      "cagr": 0.2640975522272899,
+      "mdd": -0.47241838571734485,
+      "sharpe": 0.900454729609767,
+      "turnover": 55.57856561245973,
       "rebalances": 140,
-      "transaction_cost_krw": 7080704.296246266,
-      "ending_krw": 132725401.13101277,
+      "transaction_cost_krw": 7080704.296255949,
+      "ending_krw": 130794926.55189317,
       "rebalance_policy": "threshold",
       "regimes": {
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": 0.07376235315833846,
-          "mdd_within_window": -0.34512051001527333
+          "return": 0.07376235314652702,
+          "mdd_within_window": -0.345120510017212
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.37389697483319395,
-          "mdd_within_window": -0.4711120965805806
+          "return": -0.37389697483657136,
+          "mdd_within_window": -0.47111209658256004
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 3.4264263996343427,
-          "mdd_within_window": -0.28814199964997145
+          "return": 3.426426399634435,
+          "mdd_within_window": -0.28814199965008847
         }
       }
     },
     "managed_threshold": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 10.97141562497223,
-      "cagr": 0.25436392647581085,
-      "mdd": -0.44799519385001163,
-      "sharpe": 0.8927674493461367,
-      "turnover": 51.10658226707382,
+      "end": "2026-12-24",
+      "total_return": 10.797292862172164,
+      "cagr": 0.2522647578887791,
+      "mdd": -0.44799519385136866,
+      "sharpe": 0.8873634237867443,
+      "turnover": 51.106582267087134,
       "rebalances": 140,
-      "transaction_cost_krw": 6231236.598605483,
-      "ending_krw": 119714156.2497223,
+      "transaction_cost_krw": 6231236.59861868,
+      "ending_krw": 117972928.62172164,
       "rebalance_policy": "threshold",
       "regimes": {
         "covid_2020": {
           "start": "2020-02-19",
           "end": "2020-06-30",
-          "return": 0.07376235315833846,
-          "mdd_within_window": -0.34512051001527333
+          "return": 0.07376235314652702,
+          "mdd_within_window": -0.345120510017212
         },
         "bear_2022": {
           "start": "2022-01-03",
           "end": "2022-12-30",
-          "return": -0.40815561554836177,
-          "mdd_within_window": -0.4466284330283403
+          "return": -0.4081556155502529,
+          "mdd_within_window": -0.4466284330297252
         },
         "recent_2023_2026": {
           "start": "2023-01-03",
           "end": "2026-11-11",
-          "return": 3.2005498411243014,
-          "mdd_within_window": -0.28814199964997156
+          "return": 3.200549841120626,
+          "mdd_within_window": -0.2881419996500888
         }
       }
     }
@@ -564,49 +564,49 @@
   "strategies": {
     "drawdown_original": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 12.25343299941449,
-      "cagr": 0.2660678964887251,
-      "mdd": -0.47838565851777004,
-      "sharpe": 0.9089167790538407,
+      "end": "2026-12-24",
+      "total_return": 12.057197646480969,
+      "cagr": 0.26390098782962634,
+      "mdd": -0.47838565852002457,
+      "sharpe": 0.9035135719128459,
       "turnover": 53.79999999999988,
       "rebalances": 140,
-      "ending_krw": 132534329.99414492
+      "ending_krw": 130571976.46480969
     },
     "drawdown_risk_managed": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 10.973380276477224,
-      "cagr": 0.2543827176043969,
-      "mdd": -0.453269759040273,
-      "sharpe": 0.896868906612081,
+      "end": "2026-12-24",
+      "total_return": 10.79609786939604,
+      "cagr": 0.2522531949040665,
+      "mdd": -0.45326975904192224,
+      "sharpe": 0.8913209603668245,
       "turnover": 49.39999999999991,
       "rebalances": 140,
-      "ending_krw": 119733802.76477224
+      "ending_krw": 117960978.6939604
     },
     "base_1x_only": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 9.098060311976655,
-      "cagr": 0.23502730546513217,
-      "mdd": -0.3793344084275809,
-      "sharpe": 0.9419157962819971,
+      "end": "2026-12-24",
+      "total_return": 8.949666983965608,
+      "cagr": 0.23297202973503128,
+      "mdd": -0.37933440842720123,
+      "sharpe": 0.9356015525353432,
       "turnover": 1.0,
       "rebalances": 1,
-      "ending_krw": 100980603.11976655
+      "ending_krw": 99496669.83965608
     },
     "qqq_buy_hold": {
       "start": "2016-01-04",
-      "end": "2026-12-18",
-      "total_return": 5.668186149009119,
-      "cagr": 0.1891137435517991,
-      "mdd": -0.35122525674818383,
-      "sharpe": 0.883402485708098,
+      "end": "2026-12-24",
+      "total_return": 5.708773411480283,
+      "cagr": 0.18946313367565937,
+      "mdd": -0.3512252567482299,
+      "sharpe": 0.8850210665985063,
       "turnover": 1.0,
       "rebalances": 1,
-      "ending_krw": 66681861.49009119
+      "ending_krw": 67087734.11480283
     }
   },
-  "github_run_id": "50750584001",
-  "github_run_url": "https://github.com/jwcepapa-create/autotrade_new/actions/runs/50750584001"
+  "github_run_id": "52255444753",
+  "github_run_url": "https://github.com/jwcepapa-create/autotrade_new/actions/runs/52255444753"
 }
